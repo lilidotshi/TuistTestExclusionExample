@@ -1,13 +1,13 @@
 {
-  "originHash" : "facada6d5ddbb7231ffd0e096752da2b37f15114d54fe0505385edf0b1341b66",
+  "originHash" : "200c27ac3df349120d21b7d98835fed60f069b44993b88013a582e8fe213990f",
   "pins" : [
     {
-      "identity" : "swift-protobuf",
+      "identity" : "alamofire",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/apple/swift-protobuf.git",
+      "location" : "https://github.com/Alamofire/Alamofire",
       "state" : {
-        "revision" : "c169a5744230951031770e27e475ff6eefe51f9d",
-        "version" : "1.33.3"
+        "revision" : "513364f870f6bfc468f9d2ff0a95caccc10044c5",
+        "version" : "5.10.2"
       }
     }
   ],

@@ -19,7 +19,7 @@ let project = Project(
             ),
             sources: ["TuistRunExample/Sources/**"],
             resources: ["TuistRunExample/Resources/**"],
-            dependencies: []
+            dependencies: [.target(name: "Module")]
         ),
         .target(
             name: "TuistRunExampleTests",
@@ -38,7 +38,7 @@ let project = Project(
             bundleId: "dev.tuist.TuistRunExample.Module",
             deploymentTargets: .iOS("18.0"),
             sources: ["Module/Sources/**"],
-            dependencies: []
+            dependencies: [.external(name: "Alamofire")]
         ),
         .target(
             name: "ModuleTests",
